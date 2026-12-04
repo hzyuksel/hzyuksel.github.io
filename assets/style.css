@@ -167,6 +167,8 @@ h3 { font-size: 1.1rem; margin: 0; }
   white-space: nowrap;
 }
 
+.tag.tag-first { margin-left: 0; margin-right: var(--s1); }
+
 /* Teaching */
 .courses { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s4); }
 .course {
@@ -183,6 +185,8 @@ h3 { font-size: 1.1rem; margin: 0; }
   text-transform: uppercase;
   margin-bottom: var(--s2);
 }
+.courses.compact { grid-template-columns: repeat(3, 1fr); gap: var(--s3); }
+.courses.compact .course { padding: var(--s3) var(--s4); }
 .course p { margin: var(--s2) 0 0; font-size: 0.95rem; line-height: 1.6; color: var(--muted); }
 
 /* CV */
@@ -226,7 +230,7 @@ h3 { font-size: 1.1rem; margin: 0; }
     width: 100%;
   }
   .tag { display: block; width: fit-content; margin: var(--s1) 0 0; vertical-align: 0; }
-  .courses { grid-template-columns: 1fr; gap: var(--s3); }
+  .courses, .courses.compact { grid-template-columns: 1fr; gap: var(--s3); }
   .pubs li { grid-template-columns: 1.9rem 1fr; padding: var(--s3) 0; }
   .cv-frame { display: none; }
   .site-footer .wrap { flex-direction: column; }
