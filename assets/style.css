@@ -85,7 +85,7 @@ h3 { font-size: 1.15rem; margin: 0 0 0.35rem; font-weight: 600; }
 }
 .portrait {
   width: 220px;
-  aspect-ratio: 242 / 339;
+  aspect-ratio: 4 / 5;
   border-radius: 6px;
   object-fit: cover;
   background: var(--bg-alt);
