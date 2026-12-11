@@ -192,3 +192,11 @@ main ul li, ol.steps li { margin-bottom: 0.35rem; }
 ul.cols { columns: 2; column-gap: 2.5rem; }
 ul.cols li { break-inside: avoid; }
 @media (max-width: 760px) { ul.cols { columns: 1; } }
+.lab-head { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem; }
+.lab-head .subtitle { margin-bottom: 0; }
+.lab-logo { width: 160px; height: 160px; flex-shrink: 0; }
+nav ul { flex-wrap: wrap; row-gap: 0.4rem; }
+@media (max-width: 760px) {
+  .lab-head { gap: 1rem; }
+  .lab-logo { width: 88px; height: 88px; }
+}
